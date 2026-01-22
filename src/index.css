@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f6f7fb; color: #222; }
+.container { max-width: 900px; margin: 0 auto; padding: 16px; }
+
+.app { min-height: 100vh; display: flex; flex-direction: column; }
+.main { flex: 1; }
+
+.header { background: white; border-bottom: 1px solid #e5e7eb; }
+.header__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+
+.logo { margin: 0; cursor: pointer; user-select: none; }
+.nav { display: flex; gap: 8px; }
+
+.nav__btn {
+  padding: 8px 12px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 8px;
+}
+.nav__btn.active { border-color: #2563eb; color: #2563eb; }
+
+.footer { background: white; border-top: 1px solid #e5e7eb; text-align: center; padding: 12px 0; }
+
+.posts { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 700px) { .posts { grid-template-columns: 1fr 1fr; } }
+
+.postCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+}
+.postCard__title { margin: 0 0 8px; font-size: 16px; }
+.postCard__body { margin: 0 0 12px; color: #555; white-space: pre-line; }
+
+.detailsBody { white-space: pre-line; }
+
+.btn {
+  padding: 8px 12px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.btn--ghost {
+  background: transparent;
+  border: 1px solid #e5e7eb;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.error { color: #b91c1c; }
+
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 30px 0;
+}
+.spinner {
+  width: 32px; height: 32px;
+  border: 3px solid #e5e7eb;
+  border-top: 3px solid #2563eb;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
